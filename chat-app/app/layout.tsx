@@ -16,8 +16,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Companion — AI Chat",
-  description: "Your personal AI companion that remembers everything about you",
+  title: "Riko — AI Companion",
+  description: "Riko, your personal AI companion that remembers everything about you",
 };
 
 export default function RootLayout({

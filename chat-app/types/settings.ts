@@ -1,4 +1,4 @@
-export const DEFAULT_GIRLFRIEND_NAME = "Aria";
+export const DEFAULT_GIRLFRIEND_NAME = "Riko";
 export const DEFAULT_DESCRIPTION =
   "A caring, warm, and witty AI companion who remembers everything about you.";
 export const DEFAULT_MEMORIES = "";
