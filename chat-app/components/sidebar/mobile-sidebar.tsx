@@ -36,7 +36,7 @@ export function MobileSidebar({ conversations }: MobileSidebarProps) {
             <SheetHeader className="px-4 pt-4 pb-2">
               <SheetTitle className="flex items-center gap-2 text-sm">
                 <Heart className="size-3.5 text-pink-accent" />
-                Companion AI
+                Riko — AI Companion
               </SheetTitle>
             </SheetHeader>
 
@@ -69,7 +69,7 @@ export function MobileSidebar({ conversations }: MobileSidebarProps) {
 
         <div className="flex items-center gap-1.5">
           <Heart className="size-3.5 text-pink-accent" />
-          <span className="text-sm font-medium">Companion</span>
+          <span className="text-sm font-medium">Riko</span>
         </div>
       </div>
 

@@ -34,10 +34,10 @@ export function MessageThread({ messages, status }: MessageThreadProps) {
               <Heart className="size-7 text-pink-accent" />
             </div>
             <h2 className="text-xl font-semibold text-foreground">
-              New Conversation
+              Chat with Riko
             </h2>
             <p className="mt-2 max-w-sm text-sm text-muted-foreground leading-relaxed">
-              Your companion is ready to chat. Share what&apos;s on your mind,
+              Riko is ready to chat. Share what&apos;s on your mind,
               ask a question, or just say hello.
             </p>
 

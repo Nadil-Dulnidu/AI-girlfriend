@@ -31,7 +31,7 @@ create index idx_messages_conversation on public.messages (conversation_id, crea
 create table public.agent_settings (
   id uuid primary key default gen_random_uuid(),
   user_id text not null unique,
-  girlfriend_name text not null default 'Aria',
+  girlfriend_name text not null default 'Riko',
   memories text not null default '',
   description text not null default 'A caring, warm, and witty AI companion who remembers everything about you.',
   updated_at timestamptz not null default now()

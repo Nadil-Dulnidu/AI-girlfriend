@@ -13,10 +13,10 @@ export default function Home() {
         {/* Title */}
         <div className="space-y-3">
           <h1 className="text-5xl font-bold tracking-tight">
-            Your AI <span className="text-pink-accent">Companion</span>
+            Meet <span className="text-pink-accent">Riko</span>
           </h1>
           <p className="mx-auto max-w-md text-base text-muted-foreground leading-relaxed">
-            A deeply personal AI that remembers your stories, matches your vibe,
+            Your AI companion that remembers your stories, matches your vibe,
             and grows with you over time.
           </p>
         </div>

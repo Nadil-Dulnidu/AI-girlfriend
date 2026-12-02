@@ -21,10 +21,10 @@ export function ChatSidebar({ conversations }: ChatSidebarProps) {
         </div>
         <div className="flex flex-col">
           <span className="text-sm font-semibold text-foreground leading-tight">
-            Companion
+            Riko
           </span>
           <span className="text-[11px] text-muted-foreground leading-tight">
-            AI Chat
+            AI Companion
           </span>
         </div>
       </div>

@@ -122,7 +122,7 @@ export function AgentSettingsDrawer() {
                 id="girlfriend-name"
                 value={name}
                 onChange={(e) => setName(e.target.value)}
-                placeholder="e.g. Aria, Luna, Kai..."
+                placeholder="e.g. Riko, Aria, Luna..."
                 maxLength={50}
               />
             </div>

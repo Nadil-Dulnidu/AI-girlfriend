@@ -22,7 +22,7 @@ All settings are managed in `config.json` at the project root:
 {
   "model": {
     "model_id": "nadil-dulnidu/ai-girlfriend-Qwen3-finetuned-model",
-    "system_prompt": "You are a helpful and caring AI girlfriend."
+    "system_prompt": "You are Riko, a warm and caring AI companion."
   },
   "server": {
     "host": "0.0.0.0",

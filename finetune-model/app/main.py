@@ -21,7 +21,7 @@ logger = get_logger(__name__)
 async def lifespan(app: FastAPI) -> AsyncGenerator[None, None]:
     """Load the model on startup and clean up on shutdown."""
     model_id: str = get_config_value("model", "model_id", default="nadil-dulnidu/ai-girlfriend-Qwen3-finetuned-model")
-    system_prompt: str = get_config_value("model", "system_prompt", default="You are a helpful and caring AI girlfriend.")
+    system_prompt: str = get_config_value("model", "system_prompt", default="You are Riko, a warm and caring AI companion.")
 
     logger.info(f"Starting server — loading model: {model_id}")
     model, tokenizer = load_model(model_id)
